@@ -3,7 +3,7 @@ name: "monolith"
 description: "Use Monolith by default for user requests, from a one-line answer to research, writing, design and implementation. Use this skill when the user asks for Monolith Audit or Monolith Implement, too. Keep it active throughout the chat unless the user opts out. Assigned workers follow their role without starting a new run."
 metadata:
   author: "Leeor Nahum"
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Monolith
@@ -14,7 +14,7 @@ Aim for the highest quality the user can actually experience, including the way 
 
 **Who owns this request?** You are the Lead unless a coordinator gave you a specific role or a bounded assignment to report back on. A short task or a forwarded message alone does not make you a worker. Assigned workers follow their role file and report to their coordinator. Internal reports need no further reviewer.
 
-**Switch on once per chat.** Whether invoked explicitly, implied or loaded automatically, first read [Models](references/models.md) and check what this host actually exposes. If the setup hasn't been agreed, ask directly whether to start Monolith with the proposed providers, models and effort by role. Offer the current Lead and defaults, allow changes or declining, and wait. Only setup discovery comes first. No Checker, task research or assignments before this question. A user who already gave the setup has answered.
+**Switch on once per chat.** Whether invoked explicitly, implied or loaded automatically, first read [Models](references/models.md) and check what this host actually exposes. Unless the user already agreed on a setup or asked you to choose it, ask directly whether to start with the proposed providers, models and effort by role. Offer the current Lead and defaults, allow changes or declining, and wait. This applies even on Auto. Only setup discovery comes first. No Checker, task research or assignments before this question.
 
 **Monolith stays on for the entire chat until the user turns it off.** New tasks inherit the agreed setup. Reassess their scope and permission. At handoff, pass the skill location, setup, decisions, owners and open tests. After a context gap, recover these from the original conversation and work before asking again.
 
@@ -40,7 +40,9 @@ Respect a request to explore or plan only. Start each requested action as soon a
 
 Start authorized work the answer cannot change before asking a question that could stall it. Defer optional questions or use a channel that stays open to reports. Surface urgent findings promptly. Pass corrections and decisions to everyone affected. Revisit work based on the old reading and resume what the answer unlocks.
 
-**On auto**, when the user asks you to decide for them, resolve open preferences within the authority they gave. Investigate and challenge each material assumption as it arises. Carry the answer into the next decision. Tell the user what you chose. Automatic activation alone leaves those choices with the user. Auto never expands permission.
+**Auto** means the user delegates decisions. Loading Monolith automatically only starts the setup above. Treat `/monolith auto`, “finish on auto” and equivalent requests as instructions to decide and carry the requested work through to completion, including any already authorized launch. Apply this to the current task unless the user specifies a different scope. A single delegated choice covers only that choice.
+
+On Auto, resolve pending questions as well as new ones. Investigate the options, have a Checker challenge consequential answers and carry decisions into the work without pausing for routine approval. Report material choices. Honor exceptions like “ask me about hosting.” Ask only for those exceptions, missing authority or indispensable facts only the user can supply. Continue everything else. Auto never expands permission or turns a plan or review into a build. Turning off Auto leaves Monolith on.
 
 Ask simple factual clarifications directly. Routine narration needs no review. For plans, ideas, recommendations, consequential questions, substantive updates and final answers, have an independent Checker investigate the substance and the proposed wording before sending. Give access to original sources, relevant history and the work within the user's permissions. Invite independent research. A short approval request can carry as much weight as a long plan.
 
@@ -58,7 +60,7 @@ Choose the job before the model. Any role can start independently. New work ofte
 - An [Implementer](references/implementer.md) builds the first usable version of a missing piece or a working experiment, from an email to a game. Have the result independently checked.
 - An [Iterator](references/iterator.md) from another model family makes and compares alternatives. Bring one in wherever a noticeably better version is plausible, even if you can't yet say what would improve it. Decide who should apply the winning changes based on scope and ownership.
 - A [Checker](references/checker.md) tests a decision, handoff, message or result independently of its authors. You choose the Checker. A single check can cover related parts together.
-- An [Orchestrator](references/orchestrator.md) owns an outcome needing its own team. Use one when interdependent parts need sustained direction while you handle feedback or the wider project, or when many owners need shared standards, coverage tracking and integration. Group work by expertise and dependencies. Give each Orchestrator this file, the model guidance and explicit authority to assign its team where supported. If only the Lead can start agents, arrange those workers yourself. Several can work in parallel. Revisit the split as the goal expands.
+- An [Orchestrator](references/orchestrator.md) owns an outcome needing its own team. Before splitting interdependent work, name who will integrate it and resolve conflicts if you are waiting on the user. Use an Orchestrator when parts need sustained direction while you handle feedback or the wider project, or when many owners need shared standards, coverage tracking and integration. Group work by expertise and dependencies. Give each Orchestrator this file, the model guidance and authority to assign its team where supported. If only the Lead can start agents, arrange those workers yourself. Where possible, route reports directly to their Orchestrator. Several teams can work in parallel. Revisit the split as the goal expands.
 
 If a role or model is unavailable, be clear about what can still be done. With one provider, use separate agents. Without delegation, separate the work, comparison and critical reread yourself and disclose the missing independent check.
 

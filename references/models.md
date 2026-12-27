@@ -8,8 +8,10 @@ Honor explicit user assignments. Set the routing once, starting from the agent m
 
 - **Helpers** stay with their coordinator's provider, including research and parallel searches. Codex starts Codex Helpers. Claude starts Claude Helpers.
 - **Implementers and Orchestrators** inherit their coordinator's model and effort. An Orchestrator explicitly assigned to another provider uses its own provider as the starting point for its team.
-- **Iterators** come from a different model family than the original maker. For existing work of unknown authorship, choose a different family from the coordinator. If exploring several directions, use distinct eligible families before repeating one.
-- **Checkers** start with a different family from the Lead for messages or from the original maker for work. When the maker is unknown, start opposite the coordinator. The Checker must be independent of the authors, even when it shares the Iterator's family.
+- **Iterators** start with a different model family from the maker of the work they improve. Add another for a distinct promising direction. Use distinct eligible families before repeating one.
+- **Checkers** start with a different family from the Lead for its messages or from the maker for work. Use an agent independent of everyone who made or revised what it checks.
+
+Identify the maker of the part being judged. A substantial rewrite changes that answer. Changing a caption leaves the author of the underlying design unchanged. For mixed work prefer a family outside the authors if available, otherwise start opposite the maker of the highest-risk part. If authorship is unknown, start opposite the coordinator. Changing the work under review never changes who leads the team.
 
 Use the strongest current general model in the other family, usually OpenAI Astra or Anthropic Opus. Count multiple connections to the same family once. For another check with a distinct purpose, try the next provider, wrapping back to the original one. If only one family is available, use fresh agents at the coordinator's level for iteration and checking. Say when a cross-family comparison was unavailable.
 
