@@ -1,23 +1,26 @@
 # Monolith
 
-An Agent Skill for turning a request into work that holds up in use. One Lead follows the job from the first question to the final check.
+Monolith is an Agent Skill that lets one agent stay in conversation with you while others research, build and improve the work. An independent agent checks the result and challenges the reasoning behind the answer.
 
-Ask for a date correction and a Checker can verify the edit and the reply together. Ask for an offline check-in app and the Lead can put an Orchestrator in charge of the build while you keep talking. A Checker can then try losing the connection halfway through an arrival and see whether the guest gets counted twice.
+> Use Monolith to build a check-in app for our event. It has to work when the Wi-Fi drops.
 
-## Get started
+After setup, the Lead can hand off the build while you decide whether guests can leave and re-enter. A Checker might cut the connection halfway through an arrival, then retry it to see if the guest gets counted twice. You get the app, what passed and what remains uncertain.
 
-Give RemoteSkill the [SKILL.md link](https://github.com/LeeorNahum/monolith-skill/blob/main/SKILL.md), or run this in your agent’s skills directory.
+The team fits the request. A sentence edit may need just one Checker. Ask for a plan or review alone and your files stay unchanged.
+
+## Install
+
+Add the [SKILL.md link](https://github.com/LeeorNahum/monolith-skill/blob/main/SKILL.md) to [RemoteSkill](https://remoteskill.md), or run this in your agent’s skills directory.
 
 ```sh
 git clone https://github.com/LeeorNahum/monolith-skill.git monolith
 ```
 
-> Use Monolith to improve this onboarding flow. Keep the language picker. Show me where a first-time visitor gets stuck.
+## What to expect
 
-Monolith asks you to confirm the models and effort once, then stays on for the chat until you turn it off. Automatic activation depends on your agent. You can also ask for Monolith by name. Independent review uses additional model calls. With one provider, separate agents can still check each other.
+- Your agent may start Monolith automatically. You can also ask for it by name.
+- Confirm or change the proposed models and effort once per chat. Monolith stays on until you turn it off.
+- Extra agents use more of your plan or API budget and can add time, even on small tasks.
+- Checks normally come from another model family. With one family, separate agents can still review each other.
 
-## Inside
-
-[SKILL.md](SKILL.md) guides the Lead. [Model selection](references/models.md) explains who can do each job. The Lead or an [Orchestrator](references/orchestrator.md) can call any mix of [Helpers](references/helper.md), [Implementers](references/implementer.md), [Iterators](references/iterator.md) and [Checkers](references/checker.md).
-
-Monolith recognizes the earlier names Monolith Audit and Monolith Implement. Remove old project installations and update any instructions that load them directly. A request for a review alone stays read-only.
+See [the Lead’s instructions](SKILL.md) and [role guides](references/). Monolith recognizes the earlier names Monolith Audit and Monolith Implement. Update any project instructions that still load the old skills directly.
