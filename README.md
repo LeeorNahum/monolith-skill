@@ -18,9 +18,9 @@ git clone https://github.com/LeeorNahum/monolith-skill.git monolith
 
 ## What to expect
 
-- Your agent may start Monolith automatically. You can also ask for it by name.
-- Confirm or change the proposed models and effort once per chat, or ask the agent to choose. Monolith stays on until you turn it off.
-- For hands-off decisions, say `/monolith auto` with your request or “finish on auto, but ask me about hosting” midway through. Auto still asks about an unset team. It handles open choices for that task within your permissions. You can stop Auto and keep Monolith.
+- Your agent may offer Monolith. You can also ask for it by name. It stays on until you turn it off.
+- Confirm the team once or let the agent choose. If the host cannot delegate, asking for Monolith starts solo work immediately.
+- Monolith starts collaboratively. Say `/monolith auto` or “continue on auto, but ask me about hosting” to delegate decisions within your permissions. Auto still asks about an unset team. It stays on across tasks until you change it. You can stop Auto and keep Monolith.
 - Extra agents use more of your plan or API budget and can add time, even on small tasks.
 - Checks normally come from another model family. With one family, separate agents can still review each other.
 
