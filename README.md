@@ -22,8 +22,6 @@ git clone https://github.com/LeeorNahum/monolith-skill.git monolith
 - Confirm the team once or let the agent choose. If the host cannot delegate, asking for Monolith starts solo work immediately.
 - Monolith starts collaboratively. Say `/monolith auto` or “continue on auto, but ask me about hosting” to delegate decisions within your permissions. Auto still asks about an unset team. It stays on across tasks until you change it. You can stop Auto and keep Monolith.
 - Extra agents use more of your plan or API budget and can add time, even on small tasks.
-- Checks normally come from another model family. With one family, separate agents can still review each other.
+- Checks normally come from another model family. Switching providers keeps the team within the chosen model tier. With one family, separate agents can still review each other.
 
 See [the Lead’s instructions](SKILL.md) and [role guides](references/).
-
-**Upgrading from Monolith Audit or Monolith Implement?** Monolith recognizes both names, but your agent may still load an older project copy first. Save any local changes, remove the old copies and update instructions that load them directly.

@@ -15,10 +15,27 @@ Honor explicit user assignments. Set the routing once, starting from the agent m
 
 Identify the maker of the part being judged. A substantial rewrite changes that answer. Changing a caption leaves the author of the underlying design unchanged. For mixed work prefer a family outside the authors if available, otherwise start opposite the maker of the highest-risk part. If authorship is unknown, start opposite the coordinator. Changing the work under review never changes who leads the team.
 
-Use the strongest current general model in the other family, usually OpenAI Astra or Anthropic Opus. Count multiple connections to the same family once. For another check with a distinct purpose, try the next provider, wrapping back to the original one. If only one family is available, use fresh agents at the coordinator's level for iteration and checking. Say when a cross-family comparison was unavailable.
+## Model limits
 
-Use current versions of the chosen models. Set effort explicitly when switching. Stay at or below the Lead's effort where comparable. Within a provider, never exceed the coordinator's model tier. Carry that ceiling when returning to that provider. Across providers, use the agreed model for that role. Do not infer permission for a premium tier from an unrelated provider's ranking.
+The maker guides the choice of family. The coordinator sets the model ceiling for every role, including Iterators and Checkers. Pass limits to each worker. Use the lower of the inherited ceiling and the coordinator's own limit, even when switching providers or asking the Lead to start a worker on the team's behalf.
 
-For Helpers, weigh how much judgment the assignment needs. An open question or conflicting evidence can merit the Lead's full capability. A well-defined extraction with an easy check can go to a faster model. The usual order from higher to lower capability is Astra, Sol, Terra, Luna for OpenAI and Opus, Sonnet, Haiku for Anthropic. Use specialist or premium lines such as Fable when explicitly chosen. Check current availability and suitability before choosing. Price, release date and the highest advertised tier alone tell you little about fit.
+Within a provider, the usual order from higher to lower is Astra, Sol, Terra, Luna for OpenAI and Opus, Sonnet, Haiku for Anthropic. Across providers use these conservative defaults for the highest eligible model. These are routing limits, not performance claims.
+
+| Coordinator | Other provider's ceiling |
+| --- | --- |
+| Astra | Opus |
+| Opus or Fable | Astra |
+| Sol | Sonnet |
+| Sonnet | Sol |
+| Terra or Luna | Haiku |
+| Haiku | Luna |
+
+Only the user can explicitly authorize an exception for a named assignment. Keep other limits in force. Auto, delegated setup and accepting defaults never authorize an upgrade. Use premium models such as Fable only when explicitly chosen.
+
+Use current versions and set effort at or below the coordinator's where comparable. If the paired model is unavailable, go lower, never higher. Count multiple connections to one family once. For other providers, use only tiers you can place within the ceiling. If no eligible family remains for an independent review or iteration, use a fresh agent in the same family and disclose the gap.
+
+For Helpers, match the model to the judgment needed. Conflicting evidence can merit the coordinator's full capability. A straightforward extraction with an easy check can go to a faster model.
+
+## Naming and verification
 
 Name every agent `Role · assignment`, for example `Helper · Find the source`, `Iterator · Simplify the draft` or `Checker · Review the Lead’s reply`. Use the visible title where supported and the closest permitted name otherwise. Include the full label in the brief. Helper is the general role for work outside the specialist roles. Verify what actually ran where possible. If an explicit choice is unavailable, tell the user and ask before substituting.
