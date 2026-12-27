@@ -1,6 +1,8 @@
 # Choosing agents
 
-At startup, check accessible providers, available models, supported effort settings and whether workers can delegate or continue a conversation. Use the host's capability list or visible settings. If discovery is limited, name what is known and what is uncertain. Do not promise unavailable options. Show the actual proposed choices in one concise setup question. Use the Lead's current effort where supported.
+At startup, check accessible providers, available models, supported effort settings and whether workers can delegate or continue a conversation. Use the host's capability list or visible settings. If discovery is limited, name what is known and what is uncertain. Do not promise unavailable options. Use the Lead's current effort where supported.
+
+If the user delegates setup, state your choices and begin. If setup needs confirmation, show the actual choices in one concise question. Offer to start normally or on Auto unless the user already chose a mode. A request for Auto settles the mode alone. Keep an agreed setup until it changes.
 
 Accepting the proposal keeps inherited choices as defaults. Record separately any role, provider, model or effort the user explicitly pins and the scope of each exception. Carry that distinction through handoffs.
 
