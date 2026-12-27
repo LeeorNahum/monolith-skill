@@ -6,7 +6,7 @@ Monolith is an Agent Skill that lets one agent stay in conversation with you whi
 
 After setup, the Lead can hand off the build while you decide whether guests can leave and re-enter. A Checker might cut the connection halfway through an arrival, then retry it to see if the guest gets counted twice. You get the app, what passed and what remains uncertain.
 
-The team fits the request. A sentence edit may need just one Checker. Ask for a plan or review alone and your files stay unchanged.
+The team fits the request. A sentence edit may need just one Checker. Even if you only want a plan, the team can prototype offline check-in to see what works before recommending a design.
 
 ## Install
 
