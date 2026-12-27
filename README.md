@@ -23,4 +23,6 @@ git clone https://github.com/LeeorNahum/monolith-skill.git monolith
 - Extra agents use more of your plan or API budget and can add time, even on small tasks.
 - Checks normally come from another model family. With one family, separate agents can still review each other.
 
-See [the Lead’s instructions](SKILL.md) and [role guides](references/). Monolith recognizes the earlier names Monolith Audit and Monolith Implement. Update any project instructions that still load the old skills directly.
+See [the Lead’s instructions](SKILL.md) and [role guides](references/).
+
+**Upgrading from Monolith Audit or Monolith Implement?** Monolith recognizes both names, but your agent may still load an older project copy first. Save any local changes, remove the old copies and update instructions that load them directly.
